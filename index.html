@@ -94,6 +94,7 @@ header p {
 }
 
 .days button {
+  flex: 0 0 auto;
   min-width: 92px;
   border: none;
   border-radius: 16px;
@@ -103,6 +104,9 @@ header p {
   font-size: 18px;
   cursor: pointer;
 }
+
+.days button:first-child { margin-left: auto; }
+.days button:last-child { margin-right: auto; }
 
 .days button span {
   display: block;
@@ -404,8 +408,16 @@ main {
 ========================= */
 
 .checkout {
-  border-left: 4px solid #a56cff;
+  border-left: 4px solid #5eead4;
 }
+
+.checkout h3, .checkout .time { color: #5eead4; }
+
+/* FOOD */
+.food { border-left: 4px solid #f4d78b; }
+.food h3, .food .time, .food strong { color: #f4d78b; }
+.food .place-link { color: #f4d78b; }
+.food .place-link:hover { color: #fff0ba; }
 
 .note {
   color: #91a2be;
@@ -774,6 +786,12 @@ main {
 
   </div>
 
+
+  <div class="card food">
+    <h3>🍽️ 晚餐</h3>
+    <p><a href="https://www.google.com/maps/search/?api=1&amp;query=Umekes+Fish+Market+Bar+%26+Grill%2C+Kailua-Kona%2C+Hawaii%2C+USA" target="_blank" rel="noopener noreferrer" class="place-link">Umekes ↗</a> 或 <a href="https://www.google.com/maps/search/?api=1&amp;query=TK+Noodle+House%2C+Kailua-Kona%2C+Hawaii%2C+USA" target="_blank" rel="noopener noreferrer" class="place-link">TK Noodle House ↗</a></p>
+  </div>
+
 </section>
 
 
@@ -789,7 +807,7 @@ main {
   </div>
 
 
-  <div class="card">
+  <div class="card food">
 
     <h3>🍳 飯店4客早餐</h3>
 
@@ -826,7 +844,24 @@ main {
 </div>
 
 
+  
+  <div class="card food">
+    <h3>🍽️ 午餐</h3>
+    <p><a href="https://www.google.com/maps/search/?api=1&amp;query=Da+Poke+Shack%2C+Kailua-Kona%2C+Hawaii%2C+USA" target="_blank" rel="noopener noreferrer" class="place-link">Da Poke Shack ↗</a></p>
+  </div>
+
   <div class="card activity">
+    <h3>🌴 下午自由行程｜視天氣及時間選擇</h3>
+    <div class="flight-detail">
+      <p><strong>A｜</strong><a href="https://www.google.com/maps/search/?api=1&amp;query=KTA+Super+Stores%2C+Kailua-Kona%2C+Hawaii%2C+USA" target="_blank" rel="noopener noreferrer" class="place-link">KTA Super Stores ↗</a><br>逛超市、採買零食、飲料及隔天上山的食物。</p>
+      <p><strong>B｜</strong><a href="https://www.google.com/maps/search/?api=1&amp;query=Maniniowali+Beach+Kua+Bay%2C+Hawaii%2C+USA" target="_blank" rel="noopener noreferrer" class="place-link">Kua Bay 白沙灘 ↗</a><br>海邊散步、拍照；冬季浪大，視海況決定是否下水。</p>
+      <p><strong>C｜</strong><a href="https://www.google.com/maps/search/?api=1&amp;query=Kona+Wave+Cafe%2C+Kailua-Kona%2C+Hawaii%2C+USA" target="_blank" rel="noopener noreferrer" class="place-link">Kona Wave Cafe ↗</a><br>巴西莓碗（Açaí Bowl）或夏威夷刨冰。</p>
+      <p><strong>D｜</strong><a href="https://www.google.com/maps/search/?api=1&amp;query=Kaloko-Honokohau+National+Historical+Park%2C+Hawaii%2C+USA" target="_blank" rel="noopener noreferrer" class="place-link">Kaloko-Honokōhau National Historical Park ↗</a><br>海岸散步、傳統魚池，有機會看到海龜。</p>
+    </div>
+    <p class="note">視當天時間選擇，不必全部走完；預留回飯店換衣服及浮潛報到時間。</p>
+  </div>
+
+<div class="card activity">
   <h3>
     🌊
     <a
@@ -857,6 +892,13 @@ main {
 
 </div>
 
+
+
+  <div class="card food">
+    <h3>🍽️ 晚餐</h3>
+    <p><a href="https://www.google.com/maps/search/?api=1&amp;query=On+The+Rocks%2C+Kailua-Kona%2C+Hawaii%2C+USA" target="_blank" rel="noopener noreferrer" class="place-link">On The Rocks ↗</a></p>
+    <p class="note">浮潛結束後前往，先確認最後點餐時間。</p>
+  </div>
 
 <div class="card hotel">
 
@@ -903,7 +945,14 @@ main {
 
 
 
- <!-- AKAKA FALLS -->
+ 
+  <div class="card food">
+    <h3>🥐 早餐</h3>
+    <p><a href="https://www.google.com/maps/search/?api=1&amp;query=Clover+and+Mug%2C+Kailua-Kona%2C+Hawaii%2C+USA" target="_blank" rel="noopener noreferrer" class="place-link">Clover and Mug ↗</a></p>
+    <p>Bulgogi Panini + 鮭魚 Croffle + Ube Matcha</p>
+  </div>
+
+<!-- AKAKA FALLS -->
 
 <div class="card activity">
 
@@ -1592,8 +1641,7 @@ main {
 
     <p>
       <strong>🎟️ 門票：</strong><br>
-      USD 5/人，需提前於官方網站預約，
-      最早可於 30 天前預訂
+      USD 5/人，已完成預約（入場時段 07:00–08:00）
     </p>
 
     <p>
@@ -1605,9 +1653,9 @@ main {
   href="https://gostateparks.hawaii.gov/diamondhead"
   target="_blank"
   rel="noopener noreferrer"
-  class="booking-reminder booking-link"
+  class="confirmed confirmed-link"
 >
-  🔴 待預約｜11/19 起開放預約 
+  ✅ 已預訂｜Entry 07:00–08:00 
 </a>
 
 </div>
@@ -1906,8 +1954,6 @@ main {
 
   </div>
 
-</div>
-
       <div class="card hotel">
 
     <img
@@ -2097,7 +2143,7 @@ main {
 
   <!-- CHECKOUT -->
 
-  <div class="card">
+  <div class="card checkout">
 
     <h3>
       🧳 飯店 Check-out
